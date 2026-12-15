@@ -1,0 +1,17 @@
+Alert: Multiple failed login attempts
+User: John
+Source IP: 203.0.113.45
+Failed attempts: 59 in 1 minute
+Time: 2026-10-26 02:14 AM
+---
+Alert: Failed login attempt
+User: Priya
+Source IP: 192.168.1.20
+Failed attempts: 1
+Time: 2026-10-26 09:30 AM
+---
+Alert: Login from new country
+User: Ravi
+Source IP: 198.51.100.7
+Failed attempts: 0
+Time: 2026-10-26 03:45 AM
